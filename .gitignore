@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+models/*.task
+pose_cache/
+results/
+calibration/
+*.db
+*.npz
+# raw footage shows identifiable people: keep it out of the repo
+footage/
+*.mp4
+*.mov
+# ...except the finished demo video
+!media/*.mp4

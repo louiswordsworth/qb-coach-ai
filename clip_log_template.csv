@@ -1,0 +1,5 @@
+clip_id,player,file,view,arm,experience,drop_type,distance_yd,fps,intended_shape,coach_label,notes
+T001,P01,session1/T001_side.mp4,side,right,academy,3-step,15,30,C,C,
+T001,P01,session1/T001_back.mp4,back,right,academy,3-step,15,30,C,C,same throw from behind
+T002,P01,session1/T002_side.mp4,side,right,academy,3-step,15,30,U,U,asked to throw U on purpose
+T003,P05,session1/T003_side.mp4,side,left,rookie,3-step,10,30,,U,
